@@ -1,0 +1,742 @@
+[
+  {
+    "id": "html",
+    "slug": "html",
+    "title": "HTML",
+    "category": "Web Development",
+    "price": 299,
+    "difficulty": "Beginner",
+    "description": "Build the structure of accessible web pages with semantic HTML.",
+    "icon": "html",
+    "keywords": [
+      "Elements",
+      "Links and paths",
+      "Accessible forms"
+    ],
+    "objectives": [
+      "Explain elements in HTML.",
+      "Explain links and paths in HTML.",
+      "Explain accessible forms in HTML."
+    ],
+    "lessons": [
+      {
+        "id": "html-1",
+        "title": "Elements",
+        "content": "An element gives content meaning. Wrap a standalone article in an article element and use headings to describe its sections."
+      },
+      {
+        "id": "html-2",
+        "title": "Links and paths",
+        "content": "An anchor connects documents through its href attribute. Relative paths resolve against the current document URL."
+      },
+      {
+        "id": "html-3",
+        "title": "Accessible forms",
+        "content": "Pair each input with a label. The label gives the field an accessible name and enlarges its clickable area."
+      }
+    ]
+  },
+  {
+    "id": "css",
+    "slug": "css",
+    "title": "CSS",
+    "category": "Web Development",
+    "price": 399,
+    "difficulty": "Beginner",
+    "description": "Style responsive layouts with selectors, Flexbox and Grid.",
+    "icon": "css",
+    "keywords": [
+      "The cascade",
+      "Box model",
+      "Responsive layouts"
+    ],
+    "objectives": [
+      "Explain the cascade in CSS.",
+      "Explain box model in CSS.",
+      "Explain responsive layouts in CSS."
+    ],
+    "lessons": [
+      {
+        "id": "css-1",
+        "title": "The cascade",
+        "content": "When selectors compete, specificity and source order help determine the winning declaration."
+      },
+      {
+        "id": "css-2",
+        "title": "Box model",
+        "content": "Padding sits inside a border and margin sits outside it. Border-box sizing includes padding and borders in the declared width."
+      },
+      {
+        "id": "css-3",
+        "title": "Responsive layouts",
+        "content": "Use Grid for rows and columns. A media query can change the column count when the available width shrinks."
+      }
+    ]
+  },
+  {
+    "id": "javascript",
+    "slug": "javascript",
+    "title": "JavaScript",
+    "category": "Programming",
+    "price": 699,
+    "difficulty": "Beginner",
+    "description": "Bring interfaces to life with functions, arrays and browser events.",
+    "icon": "javascript",
+    "keywords": [
+      "Variables",
+      "Array methods",
+      "Events"
+    ],
+    "objectives": [
+      "Explain variables in JavaScript.",
+      "Explain array methods in JavaScript.",
+      "Explain events in JavaScript."
+    ],
+    "lessons": [
+      {
+        "id": "javascript-1",
+        "title": "Variables",
+        "content": "Use const for a binding that stays associated with one value. Use let when the binding needs reassignment."
+      },
+      {
+        "id": "javascript-2",
+        "title": "Array methods",
+        "content": "Map transforms each item and returns a new array. Filter retains only items that satisfy a predicate."
+      },
+      {
+        "id": "javascript-3",
+        "title": "Events",
+        "content": "An event listener runs when the browser reports an interaction. Read the event target to identify the control."
+      }
+    ]
+  },
+  {
+    "id": "react",
+    "slug": "react",
+    "title": "React",
+    "category": "Frontend",
+    "price": 999,
+    "difficulty": "Intermediate",
+    "description": "Create reusable components and interactive interfaces with Hooks.",
+    "icon": "react",
+    "keywords": [
+      "Components",
+      "State",
+      "Effects"
+    ],
+    "objectives": [
+      "Explain components in React.",
+      "Explain state in React.",
+      "Explain effects in React."
+    ],
+    "lessons": [
+      {
+        "id": "react-1",
+        "title": "Components",
+        "content": "A component is a function that returns JSX. Pass data to it through read-only props."
+      },
+      {
+        "id": "react-2",
+        "title": "State",
+        "content": "A state setter schedules a render. Use a functional update when the next value depends on the previous one."
+      },
+      {
+        "id": "react-3",
+        "title": "Effects",
+        "content": "An effect synchronizes with an external system after commit. Return a cleanup function to release subscriptions."
+      }
+    ]
+  },
+  {
+    "id": "nextjs",
+    "slug": "nextjs",
+    "title": "Next.js",
+    "category": "Frontend",
+    "price": 1199,
+    "difficulty": "Intermediate",
+    "description": "Explore file-based routes, layouts and rendering in Next.js.",
+    "icon": "nextjs",
+    "keywords": [
+      "Routes",
+      "Layouts",
+      "Rendering"
+    ],
+    "objectives": [
+      "Explain routes in Next.js.",
+      "Explain layouts in Next.js.",
+      "Explain rendering in Next.js."
+    ],
+    "lessons": [
+      {
+        "id": "nextjs-1",
+        "title": "Routes",
+        "content": "Folders describe route segments in the App Router. A page file supplies the UI for its segment."
+      },
+      {
+        "id": "nextjs-2",
+        "title": "Layouts",
+        "content": "A layout wraps child segments. Shared navigation can stay mounted as you switch pages."
+      },
+      {
+        "id": "nextjs-3",
+        "title": "Rendering",
+        "content": "Server components can prepare markup on the server. Client components handle state and event listeners."
+      }
+    ]
+  },
+  {
+    "id": "typescript",
+    "slug": "typescript",
+    "title": "TypeScript",
+    "category": "Programming",
+    "price": 799,
+    "difficulty": "Intermediate",
+    "description": "Model data and catch type errors before running JavaScript.",
+    "icon": "typescript",
+    "keywords": [
+      "Annotations",
+      "Unions",
+      "Interfaces"
+    ],
+    "objectives": [
+      "Explain annotations in TypeScript.",
+      "Explain unions in TypeScript.",
+      "Explain interfaces in TypeScript."
+    ],
+    "lessons": [
+      {
+        "id": "typescript-1",
+        "title": "Annotations",
+        "content": "A type annotation states which values a binding accepts. Inference can often determine the same type automatically."
+      },
+      {
+        "id": "typescript-2",
+        "title": "Unions",
+        "content": "A union permits several possible types. Check the value before using a member specific to one type."
+      },
+      {
+        "id": "typescript-3",
+        "title": "Interfaces",
+        "content": "An interface describes an object shape. Functions accepting that interface can use any compatible object."
+      }
+    ]
+  },
+  {
+    "id": "tailwind-css",
+    "slug": "tailwind-css",
+    "title": "Tailwind CSS",
+    "category": "Frontend",
+    "price": 499,
+    "difficulty": "Beginner",
+    "description": "Compose responsive designs using utility classes.",
+    "icon": "tailwind-css",
+    "keywords": [
+      "Utilities",
+      "Breakpoints",
+      "States"
+    ],
+    "objectives": [
+      "Explain utilities in Tailwind CSS.",
+      "Explain breakpoints in Tailwind CSS.",
+      "Explain states in Tailwind CSS."
+    ],
+    "lessons": [
+      {
+        "id": "tailwind-css-1",
+        "title": "Utilities",
+        "content": "Each utility expresses a small styling decision. Combine spacing and layout classes directly in markup."
+      },
+      {
+        "id": "tailwind-css-2",
+        "title": "Breakpoints",
+        "content": "Responsive variants apply from a chosen minimum width. Start with the mobile layout and add larger variants."
+      },
+      {
+        "id": "tailwind-css-3",
+        "title": "States",
+        "content": "Focus and hover variants adapt the same component to interaction. Preserve a visible keyboard focus style."
+      }
+    ]
+  },
+  {
+    "id": "bootstrap",
+    "slug": "bootstrap",
+    "title": "Bootstrap",
+    "category": "Frontend",
+    "price": 399,
+    "difficulty": "Beginner",
+    "description": "Build adaptable interfaces with a responsive grid and components.",
+    "icon": "bootstrap",
+    "keywords": [
+      "Containers",
+      "Columns",
+      "Components"
+    ],
+    "objectives": [
+      "Explain containers in Bootstrap.",
+      "Explain columns in Bootstrap.",
+      "Explain components in Bootstrap."
+    ],
+    "lessons": [
+      {
+        "id": "bootstrap-1",
+        "title": "Containers",
+        "content": "Containers set horizontal boundaries and padding for a layout."
+      },
+      {
+        "id": "bootstrap-2",
+        "title": "Columns",
+        "content": "Rows organize columns inside a twelve-column grid. Breakpoint classes change the space each column takes."
+      },
+      {
+        "id": "bootstrap-3",
+        "title": "Components",
+        "content": "Component classes provide coordinated styles. Include accessible labels when using icon-only buttons."
+      }
+    ]
+  },
+  {
+    "id": "nodejs",
+    "slug": "nodejs",
+    "title": "Node.js",
+    "category": "Backend",
+    "price": 999,
+    "difficulty": "Intermediate",
+    "description": "Explore the event loop and asynchronous server-side JavaScript.",
+    "icon": "nodejs",
+    "keywords": [
+      "Runtime",
+      "Modules",
+      "Async I/O"
+    ],
+    "objectives": [
+      "Explain runtime in Node.js.",
+      "Explain modules in Node.js.",
+      "Explain async i/o in Node.js."
+    ],
+    "lessons": [
+      {
+        "id": "nodejs-1",
+        "title": "Runtime",
+        "content": "Node runs JavaScript outside a browser. It provides filesystem and networking APIs instead of a document object."
+      },
+      {
+        "id": "nodejs-2",
+        "title": "Modules",
+        "content": "Modules expose named or default exports. Import the functions you need to keep responsibilities clear."
+      },
+      {
+        "id": "nodejs-3",
+        "title": "Async I/O",
+        "content": "Asynchronous I/O lets the runtime handle other work while a file operation completes."
+      }
+    ]
+  },
+  {
+    "id": "expressjs",
+    "slug": "expressjs",
+    "title": "Express.js",
+    "category": "Backend",
+    "price": 799,
+    "difficulty": "Intermediate",
+    "description": "Organize request handlers, routes and middleware.",
+    "icon": "expressjs",
+    "keywords": [
+      "Routing",
+      "Middleware",
+      "Responses"
+    ],
+    "objectives": [
+      "Explain routing in Express.js.",
+      "Explain middleware in Express.js.",
+      "Explain responses in Express.js."
+    ],
+    "lessons": [
+      {
+        "id": "expressjs-1",
+        "title": "Routing",
+        "content": "A route pairs a method and path with a handler. The handler receives request and response objects."
+      },
+      {
+        "id": "expressjs-2",
+        "title": "Middleware",
+        "content": "Middleware can inspect a request before passing control to the next function."
+      },
+      {
+        "id": "expressjs-3",
+        "title": "Responses",
+        "content": "Set an appropriate status code and return JSON for structured data. Finish each request exactly once."
+      }
+    ]
+  },
+  {
+    "id": "java",
+    "slug": "java",
+    "title": "Java",
+    "category": "Programming",
+    "price": 999,
+    "difficulty": "Beginner",
+    "description": "Work with classes, objects and typed collections in Java.",
+    "icon": "java",
+    "keywords": [
+      "Types",
+      "Classes",
+      "Collections"
+    ],
+    "objectives": [
+      "Explain types in Java.",
+      "Explain classes in Java.",
+      "Explain collections in Java."
+    ],
+    "lessons": [
+      {
+        "id": "java-1",
+        "title": "Types",
+        "content": "Java checks variable types during compilation. Primitive types store simple values while references point to objects."
+      },
+      {
+        "id": "java-2",
+        "title": "Classes",
+        "content": "A class groups fields and methods. A constructor initializes each new instance."
+      },
+      {
+        "id": "java-3",
+        "title": "Collections",
+        "content": "A list preserves order and allows duplicates. A set represents distinct elements."
+      }
+    ]
+  },
+  {
+    "id": "python",
+    "slug": "python",
+    "title": "Python",
+    "category": "Programming",
+    "price": 799,
+    "difficulty": "Beginner",
+    "description": "Solve everyday problems with readable Python programs.",
+    "icon": "python",
+    "keywords": [
+      "Sequences",
+      "Functions",
+      "Dictionaries"
+    ],
+    "objectives": [
+      "Explain sequences in Python.",
+      "Explain functions in Python.",
+      "Explain dictionaries in Python."
+    ],
+    "lessons": [
+      {
+        "id": "python-1",
+        "title": "Sequences",
+        "content": "Lists store ordered mutable values. A slice selects a range and produces a new list."
+      },
+      {
+        "id": "python-2",
+        "title": "Functions",
+        "content": "Define a function to name a computation. Return a result to make the computation reusable."
+      },
+      {
+        "id": "python-3",
+        "title": "Dictionaries",
+        "content": "A dictionary maps keys to values. Use get when a missing key should produce a default."
+      }
+    ]
+  },
+  {
+    "id": "django",
+    "slug": "django",
+    "title": "Django",
+    "category": "Backend",
+    "price": 999,
+    "difficulty": "Intermediate",
+    "description": "Connect models, views and URL patterns in Django.",
+    "icon": "django",
+    "keywords": [
+      "URL patterns",
+      "Models",
+      "Templates"
+    ],
+    "objectives": [
+      "Explain url patterns in Django.",
+      "Explain models in Django.",
+      "Explain templates in Django."
+    ],
+    "lessons": [
+      {
+        "id": "django-1",
+        "title": "URL patterns",
+        "content": "A URL pattern maps an incoming path to a view function or class."
+      },
+      {
+        "id": "django-2",
+        "title": "Models",
+        "content": "A model describes persistent records through fields. Migrations track changes to their structure."
+      },
+      {
+        "id": "django-3",
+        "title": "Templates",
+        "content": "Templates combine context values with markup. Keep business rules in Python and presentation in the template."
+      }
+    ]
+  },
+  {
+    "id": "spring-boot",
+    "slug": "spring-boot",
+    "title": "Spring Boot",
+    "category": "Backend",
+    "price": 1299,
+    "difficulty": "Advanced",
+    "description": "Structure Java applications with controllers and services.",
+    "icon": "spring-boot",
+    "keywords": [
+      "Configuration",
+      "Controllers",
+      "Injection"
+    ],
+    "objectives": [
+      "Explain configuration in Spring Boot.",
+      "Explain controllers in Spring Boot.",
+      "Explain injection in Spring Boot."
+    ],
+    "lessons": [
+      {
+        "id": "spring-boot-1",
+        "title": "Configuration",
+        "content": "Spring Boot configures common components based on available dependencies and application settings."
+      },
+      {
+        "id": "spring-boot-2",
+        "title": "Controllers",
+        "content": "Controllers map requests to methods. Bound parameters make path and query values available to handlers."
+      },
+      {
+        "id": "spring-boot-3",
+        "title": "Injection",
+        "content": "Constructor injection supplies dependencies when an object is created. This keeps services easy to replace in tests."
+      }
+    ]
+  },
+  {
+    "id": "sql",
+    "slug": "sql",
+    "title": "SQL",
+    "category": "Database",
+    "price": 599,
+    "difficulty": "Beginner",
+    "description": "Query relational data with filters, joins and aggregations.",
+    "icon": "sql",
+    "keywords": [
+      "Selection",
+      "Joins",
+      "Groups"
+    ],
+    "objectives": [
+      "Explain selection in SQL.",
+      "Explain joins in SQL.",
+      "Explain groups in SQL."
+    ],
+    "lessons": [
+      {
+        "id": "sql-1",
+        "title": "Selection",
+        "content": "SELECT chooses columns from a table. WHERE restricts the rows included in the result."
+      },
+      {
+        "id": "sql-2",
+        "title": "Joins",
+        "content": "A join matches rows using a relationship. A left join also retains unmatched rows from the left table."
+      },
+      {
+        "id": "sql-3",
+        "title": "Groups",
+        "content": "GROUP BY partitions rows before aggregation. COUNT and SUM summarize each group."
+      }
+    ]
+  },
+  {
+    "id": "mongodb",
+    "slug": "mongodb",
+    "title": "MongoDB",
+    "category": "Database",
+    "price": 799,
+    "difficulty": "Intermediate",
+    "description": "Design document collections and query nested data.",
+    "icon": "mongodb",
+    "keywords": [
+      "Documents",
+      "Queries",
+      "Indexes"
+    ],
+    "objectives": [
+      "Explain documents in MongoDB.",
+      "Explain queries in MongoDB.",
+      "Explain indexes in MongoDB."
+    ],
+    "lessons": [
+      {
+        "id": "mongodb-1",
+        "title": "Documents",
+        "content": "A document stores field-value pairs and may contain nested objects and arrays."
+      },
+      {
+        "id": "mongodb-2",
+        "title": "Queries",
+        "content": "A filter describes documents to match. A projection limits which fields are returned."
+      },
+      {
+        "id": "mongodb-3",
+        "title": "Indexes",
+        "content": "An index accelerates matching queries but adds storage and write overhead. Choose indexes based on actual access patterns."
+      }
+    ]
+  },
+  {
+    "id": "git-and-github",
+    "slug": "git-and-github",
+    "title": "Git and GitHub",
+    "category": "Developer Tools",
+    "price": 399,
+    "difficulty": "Beginner",
+    "description": "Track changes and collaborate through branches and pull requests.",
+    "icon": "git-and-github",
+    "keywords": [
+      "Commits",
+      "Branches",
+      "Review"
+    ],
+    "objectives": [
+      "Explain commits in Git and GitHub.",
+      "Explain branches in Git and GitHub.",
+      "Explain review in Git and GitHub."
+    ],
+    "lessons": [
+      {
+        "id": "git-and-github-1",
+        "title": "Commits",
+        "content": "Stage related changes and commit a snapshot. A focused message describes the purpose of the change."
+      },
+      {
+        "id": "git-and-github-2",
+        "title": "Branches",
+        "content": "A branch points to a line of development. Separate branches allow independent work."
+      },
+      {
+        "id": "git-and-github-3",
+        "title": "Review",
+        "content": "A pull request compares branches. Review the diff and discuss changes before merging."
+      }
+    ]
+  },
+  {
+    "id": "rest-api",
+    "slug": "rest-api",
+    "title": "REST API",
+    "category": "Web Development",
+    "price": 599,
+    "difficulty": "Intermediate",
+    "description": "Understand HTTP resources, status codes and JSON responses.",
+    "icon": "rest-api",
+    "keywords": [
+      "Resources",
+      "Methods",
+      "Status codes"
+    ],
+    "objectives": [
+      "Explain resources in REST API.",
+      "Explain methods in REST API.",
+      "Explain status codes in REST API."
+    ],
+    "lessons": [
+      {
+        "id": "rest-api-1",
+        "title": "Resources",
+        "content": "A resource has an address. Clients use its URL to request or change a representation."
+      },
+      {
+        "id": "rest-api-2",
+        "title": "Methods",
+        "content": "GET reads a representation while POST often creates a new resource. Choose a method that communicates intent."
+      },
+      {
+        "id": "rest-api-3",
+        "title": "Status codes",
+        "content": "A response combines a status and optional body. A 404 reports a missing resource and a 201 reports creation."
+      }
+    ]
+  },
+  {
+    "id": "docker",
+    "slug": "docker",
+    "title": "Docker",
+    "category": "Developer Tools",
+    "price": 999,
+    "difficulty": "Intermediate",
+    "description": "Package applications into images and run portable containers.",
+    "icon": "docker",
+    "keywords": [
+      "Images",
+      "Containers",
+      "Volumes"
+    ],
+    "objectives": [
+      "Explain images in Docker.",
+      "Explain containers in Docker.",
+      "Explain volumes in Docker."
+    ],
+    "lessons": [
+      {
+        "id": "docker-1",
+        "title": "Images",
+        "content": "An image contains a filesystem and startup settings. Its layered structure allows content reuse."
+      },
+      {
+        "id": "docker-2",
+        "title": "Containers",
+        "content": "A container is a running instance of an image. Its writable layer is separate from the base image."
+      },
+      {
+        "id": "docker-3",
+        "title": "Volumes",
+        "content": "Volumes preserve application data independently of a container lifecycle. Mount them at paths where the application writes."
+      }
+    ]
+  },
+  {
+    "id": "c-programming",
+    "slug": "c-programming",
+    "title": "C Programming",
+    "category": "Programming",
+    "price": 499,
+    "difficulty": "Beginner",
+    "description": "Learn memory, pointers and structured programming in C.",
+    "icon": "c-programming",
+    "keywords": [
+      "Compilation",
+      "Pointers",
+      "Arrays"
+    ],
+    "objectives": [
+      "Explain compilation in C Programming.",
+      "Explain pointers in C Programming.",
+      "Explain arrays in C Programming."
+    ],
+    "lessons": [
+      {
+        "id": "c-programming-1",
+        "title": "Compilation",
+        "content": "The compiler translates source files into object files. A linker combines these into an executable."
+      },
+      {
+        "id": "c-programming-2",
+        "title": "Pointers",
+        "content": "A pointer holds an address. Dereferencing it accesses the object at that address when its lifetime is valid."
+      },
+      {
+        "id": "c-programming-3",
+        "title": "Arrays",
+        "content": "Array elements occupy consecutive memory locations. Track the length to keep every access within bounds."
+      }
+    ]
+  }
+]
