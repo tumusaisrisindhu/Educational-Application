@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{% block title %}{% endblock %} · LearnHub</title>
+    <style>
+      :root {
+        --background: #f8f7fc;
+        --surface: #ffffff;
+        --text: #201936;
+        --muted: #615a73;
+        --accent: #6d28d9;
+        --border: #e4ddef;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: var(--background);
+        color: var(--text);
+        font:
+          1rem / 1.5 system-ui,
+          sans-serif;
+      }
+
+      header {
+        padding: 1rem clamp(1rem, 5vw, 3rem);
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+      }
+
+      a {
+        color: var(--accent);
+      }
+
+      .brand {
+        color: var(--text);
+        font-weight: 750;
+        text-decoration: none;
+      }
+
+      main {
+        padding: clamp(2rem, 8vh, 5rem) 1rem;
+      }
+
+      .account {
+        max-width: 28rem;
+        margin: 0 auto;
+        padding: clamp(1.25rem, 5vw, 2rem);
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 1.25rem;
+        box-shadow: 0 12px 32px rgb(32 25 54 / 8%);
+      }
+
+      h1 {
+        margin: 0;
+        line-height: 1.2;
+      }
+      p {
+        color: var(--muted);
+      }
+      label {
+        display: block;
+        margin-bottom: 0.4rem;
+        font-weight: 600;
+      }
+
+      input,
+      button {
+        width: 100%;
+        padding: 0.75rem 1rem;
+        border-radius: 0.65rem;
+        font: inherit;
+      }
+
+      input {
+        border: 1px solid var(--border);
+        color: var(--text);
+      }
+
+      button {
+        margin-top: 1rem;
+        border: 0;
+        background: var(--accent);
+        color: white;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      .password-field + .password-field {
+        margin-top: 1rem;
+      }
+
+      .password-help {
+        margin-top: 0.5rem;
+        color: var(--muted);
+        font-size: 0.875rem;
+      }
+
+      .password-help ul {
+        margin: 0;
+        padding-left: 1.25rem;
+      }
+
+      :focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 3px;
+      }
+      .errorlist {
+        color: #a61b31;
+      }
+      .back {
+        display: inline-block;
+        margin-top: 1rem;
+      }
+
+      .button-link {
+        display: block;
+        width: 100%;
+        margin-top: 1rem;
+        padding: 0.75rem 1rem;
+        border-radius: 0.65rem;
+        background: var(--accent);
+        color: white;
+        font-weight: 700;
+        text-align: center;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <header><a class="brand" href="/">LearnHub</a></header>
+    <main>
+      <section class="account" aria-labelledby="page-title">
+        {% block content %}{% endblock %}
+      </section>
+    </main>
+  </body>
+</html>
