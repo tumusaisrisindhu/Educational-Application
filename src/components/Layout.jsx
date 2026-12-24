@@ -14,40 +14,30 @@ import {
   LuLibraryBig,
   LuArrowRight,
 } from 'react-icons/lu'
-import { useAuth, useCart } from '../context/hooks'
+import { useAuth, useCart, useNotice } from '../context/hooks'
 
-// CONCEPT: Layout Rendering
-// Render the shared header, matched page and footer for the current URL.
 export default function Layout() {
-  // CONCEPT: Context Consumer
-  // Read the current user and sign-out action without forwarding them through App.
   const { user, logout } = useAuth()
-  // CONCEPT: Context Consumer Re-rendering
-  // When the cart provider publishes new items this header renders the revised count.
-  // CONCEPT: useContext
-  // The useCart hook reads the cart provider for this header.
   const { items } = useCart()
-  // CONCEPT: useState
-  // Remember whether the narrow-screen navigation is expanded.
+  const notice = useNotice()
   const [open, setOpen] = useState(false)
-  // CONCEPT: useNavigate
-  // Get the router's navigation function for the post-logout redirect.
   const navigate = useNavigate()
-  // CONCEPT: useLocation
-  // Read the current pathname for the title and catalogue navigation highlight.
   const { pathname } = useLocation()
-  // CONCEPT: useEffect
-  // Synchronize the browser tab title on mount and whenever pathname changes.
+
   useEffect(() => {
     const name = pathname.split('/').filter(Boolean).pop() || 'Course catalogue'
     document.title = name.replaceAll('-', ' ') + ' · LearnHub'
   }, [pathname])
-  function leave() {
-    logout()
-    // CONCEPT: Programmatic Navigation
-    // Replace the private page with the public catalogue after logging out.
-    navigate('/', { replace: true })
+
+  async function leave() {
+    try {
+      await logout()
+      navigate('/', { replace: true })
+    } catch (error) {
+      notice(error.message)
+    }
   }
+  
   return (
     // CONCEPT: React Fragment
     // Group the navigation, main region and footer without adding a wrapper element.
