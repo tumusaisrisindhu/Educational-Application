@@ -267,7 +267,6 @@ export default function AccountForm({ mode }) {
             <ul>
               <li>student1 / Stud@123 · owns HTML and CSS</li>
               <li>student2 / Stud@1234 · new student</li>
-              <li>admin / Admin@123 · administrator</li>
             </ul>
           </details>
         </>
